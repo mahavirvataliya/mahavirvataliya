@@ -1,94 +1,87 @@
 <div align="center">
 
 <img src="https://komarev.com/ghpvc/?username=mahavirvataliya&label=Profile%20views&color=0e75b6&style=flat-square" alt="Profile views" />
-<img src="https://img.shields.io/github/followers/mahavirvataliya?label=Followers&style=flat-square&color=0e75b6" alt="Followers" />
 
 # Mahavir Vataliya
 
-**Full Stack Developer** · React · Vue · React Native · Laravel · Node.js · AWS
+**Full-Stack Engineer — React, NextJS, Supabase, Python & Agentic AI**
 
-Building end-to-end products — from pixel-perfect frontends and cross-platform mobile apps
-to scalable APIs and cloud infrastructure on AWS.
+📍 Vadodara, India · 🌐 Fully remote 6+ years with US & EU B2B clients
+
+*I own the full loop: customer conversation → product decision → build → deploy → production traces → iterate.*
 
 </div>
+
+---
+
+### ⚡ At a Glance
+
+| | |
+|---|---|
+| **8+ years** in production | **1M+ users** scaled at 99%+ uptime |
+| **60% cloud cost cut** (self-hosted Supabase) | **Shipped agentic AI products** in production |
 
 ---
 
 ### 👨‍💻 About Me
 
-- 🔭 I’m currently building full stack products at **[Tech at Infinity](mailto:mahavir@techatinfinity.in)**
-- 💬 Ask me about **React, Vue, React Native, Laravel, Node.js and AWS**
-- 🌱 Always exploring new tools across the JavaScript & PHP ecosystems
-- 📫 Reach me at **mahavir@techatinfinity.in**
+Product-minded full-stack engineer with 8+ years of production experience across **React, NextJS, Supabase, Python (FastAPI), TypeScript/Node.js** — with shipped **agentic AI products** (RAG platforms, multi-agent orchestration, AI voice agents).
+
+Currently **Chief Architect at AtliQ Technologies**, owning the full product loop for B2B client engagements across CRM, LMS, fintech, and AI automation.
+
+🔭 **Open to senior remote roles** — full-stack, platform & AI product engineering.
+
+---
+
+### 🚀 Featured Projects
+
+#### [Knogen.ai — Enterprise Agentic RAG Platform](https://mahavirvataliya.github.io/projects/knogen-ai)
+Production enterprise RAG with RBAC-scoped retrieval, grounded citations, SharePoint document automation, human-in-the-loop review, and cost-aware routing between local (Ollama) and hosted models.
+`Python` `FastAPI` `LangChain` `Milvus` `Azure AI Foundry`
+
+#### [Org-wide Secure Deployment Platform](https://mahavirvataliya.github.io/projects/zero-trust-deployment-platform)
+Cloudflare Zero Trust + Coolify self-hosted PaaS — every internal tool behind Zero Trust with centralized access policies and audit trails, so teams ship AI-built tools fast without betting the security posture.
+`Cloudflare Zero Trust` `Coolify` `Docker` `Terraform` `CI/CD`
+
+#### [Codebasics.io — Learning Platform at 1M+ Users](https://mahavirvataliya.github.io/projects/codebasics-io)
+High-traffic B2B/B2C platform scaled to 1M+ users at 99%+ uptime — critical stored procedure 4s → 100ms, DB performance +30%, multi-currency payments with idempotent transactions and webhook reconciliation.
+`Laravel` `React` `AWS` `Redis` `MySQL` `CloudFront`
+
+#### [CFR.org — Headless Replatforming](https://mahavirvataliya.github.io/projects/cfr-org)
+Replatformed the Council on Foreign Relations publication from legacy Drupal to headless WordPress + NextJS with custom Gutenberg-mapped rendering blocks and Python content-migration pipelines.
+`NextJS` `Headless WordPress` `Python` `Terraform` `Azure DevOps`
+
+🔍 More case studies — including AI voice agents, multi-agent orchestration, and a police-department LLM product — at **[mahavirvataliya.github.io/projects](https://mahavirvataliya.github.io/projects)**
 
 ---
 
 ### 🛠️ Tech Stack
 
-**Frontend**
+**Frontend** — React, NextJS (App Router, SSR/ISR), TypeScript, React Native, TailwindCSS, WebSockets
 
-![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
-![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=next.js&logoColor=white)
-![Vue.js](https://img.shields.io/badge/Vue.js-35495E?style=flat-square&logo=vue.js&logoColor=4FC08D)
-![Nuxt](https://img.shields.io/badge/Nuxt-002E3B?style=flat-square&logo=nuxt.js&logoColor=00DC82)
-![TypeScript](https://img.shields.io/badge/TypeScript-007ACC?style=flat-square&logo=typescript&logoColor=white)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat-square&logo=tailwind-css&logoColor=white)
-![Bootstrap](https://img.shields.io/badge/Bootstrap-563D7C?style=flat-square&logo=bootstrap&logoColor=white)
+**Backend** — Python (FastAPI, Pandas), Node.js (NestJS), PHP (Laravel), REST APIs, event-driven queues (RabbitMQ, Redis)
 
-**Backend**
+**Databases** — Supabase (Postgres, Auth, self-hosted), PostgreSQL, MySQL, Redis, MongoDB, DynamoDB, Milvus (vector)
 
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=node.js&logoColor=white)
-![Express](https://img.shields.io/badge/Express-000000?style=flat-square&logo=express&logoColor=white)
-![Laravel](https://img.shields.io/badge/Laravel-FF2D20?style=flat-square&logo=laravel&logoColor=white)
-![PHP](https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white)
-![GraphQL](https://img.shields.io/badge/GraphQL-E10098?style=flat-square&logo=graphql&logoColor=white)
+**Agentic AI & LLM Products** — LangChain, RAG & embedding pipelines, multi-agent orchestration, MCP servers, AI evaluation gates, OpenAI + Ollama, AI voice agents (LiveKit, FreeSWITCH, Asterisk)
 
-**Mobile**
+**Cloud & DevOps** — AWS (Lambda, EC2, S3, RDS, CloudFront), Azure, Cloudflare (Pages, CDN, Zero Trust, Stream), Docker, Terraform, GitHub Actions / GitLab CI, Coolify
 
-![React Native](https://img.shields.io/badge/React_Native-20232A?style=flat-square&logo=react&logoColor=61DAFB)
-![Flutter](https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white)
-
-**Cloud & DevOps**
-
-![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=amazon-aws&logoColor=FF9900)
-![Azure](https://img.shields.io/badge/Azure-0078D4?style=flat-square&logo=microsoft-azure&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
-![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=flat-square&logo=kubernetes&logoColor=white)
-![Nginx](https://img.shields.io/badge/Nginx-009639?style=flat-square&logo=nginx&logoColor=white)
-![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=github-actions&logoColor=white)
-
-**Databases**
-
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white)
-![Redis](https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white)
+**Observability** — New Relic, CloudWatch, Uptime Kuma, SonarQube — production tracing, retries & failed-sync recovery
 
 ---
 
-### 📊 GitHub Stats
+### 🔓 Open Source & Community
 
-<div align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=mahavirvataliya&show_icons=true&locale=en&theme=default&hide_border=true" alt="GitHub stats" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs?username=mahavirvataliya&show_icons=true&locale=en&layout=compact&hide_border=true" alt="Top languages" />
-</div>
-
-<div align="center">
-  <img width="70%" src="https://streak-stats.demolab.com?user=mahavirvataliya&hide_border=true" alt="GitHub streak" />
-</div>
-
-<div align="center">
-  <a href="https://github.com/ryo-ma/github-profile-trophy">
-    <img width="70%" src="https://github-profile-trophy.vercel.app/?username=mahavirvataliya&column=7&theme=flat&no-frame=true" alt="Trophies" />
-  </a>
-</div>
+- 🏆 **Author of IPE** — open-source, self-hostable Pusher-server alternative in Go for realtime WebSockets at scale
+- 🔀 **Merged PR to [react-native-webview](https://github.com/react-native-webview/react-native-webview)** — used across the React Native ecosystem
+- 🎯 Organised a company hackathon and **won** with an API proxy featuring pricing and rate limiting
 
 ---
 
-### 🔍 Find My Work
+### ✍️ Writing
 
-- 🌐 Portfolio & blog: **[mahavirvataliya.github.io](https://mahavirvataliya.github.io)**
-- 📦 All of my projects: **[github.com/mahavirvataliya](https://github.com/mahavirvataliya?tab=repositories)**
+Engineering notes on scaling, self-hosting, and shipping LLM products to production — **[mahavirvataliya.github.io/blog](https://mahavirvataliya.github.io/blog)**
 
 ---
 
@@ -97,12 +90,12 @@ to scalable APIs and cloud infrastructure on AWS.
 <div align="center">
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=githubpages&logoColor=white)](https://mahavirvataliya.github.io)
+[![Résumé](https://img.shields.io/badge/R%C3%A9sum%C3%A9-EA4335?style=for-the-badge&logo=adobeacrobatreader&logoColor=white)](https://mahavirvataliya.github.io/resume)
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/mahavirvataliya)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/mahavirvataliya)
 [![X / Twitter](https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white)](https://twitter.com/mahavirvataliya)
 [![Stack Overflow](https://img.shields.io/badge/Stack_Overflow-FE7A16?style=for-the-badge&logo=stack-overflow&logoColor=white)](https://stackoverflow.com/users/8735680)
-[![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://instagram.com/mahavirvataliya)
-[![Facebook](https://img.shields.io/badge/Facebook-1877F2?style=for-the-badge&logo=facebook&logoColor=white)](https://fb.com/mahavirvataliya)
-[![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:mahavir@techatinfinity.in)
+[![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:mahavir.vataliya110@gmail.com)
 
 </div>
 

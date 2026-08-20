@@ -10,6 +10,8 @@
 
 *I own the full loop: customer conversation → product decision → build → deploy → production traces → iterate.*
 
+🔧 **Selected work & case studies → [mahavirvataliya.github.io/#work](https://mahavirvataliya.github.io/#work)**
+
 </div>
 
 ---
@@ -28,6 +30,8 @@
 Product-minded full-stack engineer with 8+ years of production experience across **React, NextJS, Supabase, Python (FastAPI), TypeScript/Node.js** — with shipped **agentic AI products** (RAG platforms, multi-agent orchestration, AI voice agents).
 
 Currently **Chief Architect at AtliQ Technologies**, owning the full product loop for B2B client engagements across CRM, LMS, fintech, and AI automation.
+
+🛠️ My work — project case studies with metrics, stack, and outcomes: **[mahavirvataliya.github.io/#work](https://mahavirvataliya.github.io/#work)**
 
 🔭 **Open to senior remote roles** — full-stack, platform & AI product engineering.
 

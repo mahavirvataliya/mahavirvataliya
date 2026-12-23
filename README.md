@@ -4,7 +4,7 @@
 
 # Mahavir Vataliya
 
-**Full-Stack Engineer — React, NextJS, Supabase, Python & Agentic AI**
+**Full-Stack Engineer — PHP (Laravel), React/NextJS, AWS ECS/DevOps, Python & Agentic AI**
 
 📍 Vadodara, India · 🌐 Fully remote 6+ years with US & EU B2B clients
 
@@ -20,24 +20,33 @@
 
 | | |
 |---|---|
-| **8+ years** in production | **1M+ users** scaled at 99%+ uptime |
-| **60% cloud cost cut** (self-hosted Supabase) | **Shipped agentic AI products** in production |
+| **8+ years** in production | **1M+ users (~280K req/day)** at 99%+ uptime |
+| **60% cloud cost cut** (ECS Fargate & self-hosted Supabase) | **140-tool Laravel MCP server** & sandboxed AI agents |
+| **900 → 7 DB queries** (home) · **4s → 100ms** proc | **384 merged PRs** across 19 repos (since Dec 2025) |
 
 ---
 
 ### 👨‍💻 About Me
 
-Product-minded full-stack engineer with 8+ years of production experience across **React, NextJS, Supabase, Python (FastAPI), TypeScript/Node.js** — with shipped **agentic AI products** (RAG platforms, multi-agent orchestration, AI voice agents).
+Product-minded full-stack engineer with 8+ years of production experience across **PHP (Laravel 9–13), React/NextJS, React Native, Python (FastAPI), Node.js (NestJS), Supabase, and AWS (ECS Fargate, Terraform, Docker)** — with shipped **agentic AI products** (enterprise RAG platforms, production MCP servers, sandboxed Claude Code factory agents, multi-agent orchestration, and AI voice agents).
 
-Currently **Chief Architect at AtliQ Technologies**, owning the full product loop for B2B client engagements across CRM, LMS, fintech, and AI automation.
+Currently **Chief Architect at AtliQ Technologies**, owning the full product loop for **Codebasics.io** and B2B client engagements across LMS, CRM, video streaming, fintech, and AI automation.
 
 🛠️ My work — project case studies with metrics, stack, and outcomes: **[mahavirvataliya.github.io/#work](https://mahavirvataliya.github.io/#work)**
 
-🔭 **Open to senior remote roles** — full-stack, platform & AI product engineering.
+🔭 **Open to senior remote roles** — full-stack (Laravel / React), platform & AI product engineering.
 
 ---
 
 ### 🚀 Featured Projects
+
+#### [Codebasics.io — Learning Platform, AWS ECS DevOps & Ecosystem (1M+ Users)](https://mahavirvataliya.github.io/projects/codebasics-io)
+High-traffic B2B/B2C platform scaled to **1M+ users (~280K req/day)** at **99%+ uptime**: upgraded live LMS **Laravel 9 → 13 & PHP 8.2 → 8.4**; cut DB queries **900 → 7** (home) and **400 → 75** (course) + stored proc **4s → 100ms**; migrated **Elastic Beanstalk → Docker-based AWS ECS Fargate via Terraform** (Graviton Spot, idle-shutdown PR preview environments, GitHub Actions OIDC, SES→SQS→Lambda email pipeline, 60% cloud cost cut). Also built the Next.js/NestJS/BullMQ **Video Management System** (5 GB+ multi-provider sync across S3/Vimeo/Gumlet/Cloudflare Stream), **Virtual Internships / CareerTorch**, and **Codebasics Mobile App** (React Native/Expo).
+`Laravel 13` `PHP 8.4` `React / NextJS` `React Native` `AWS ECS Fargate` `Terraform` `Docker` `Redis` `MySQL` `PostgreSQL`
+
+#### Codebasics Admin MCP Server & Build Factory AI Agents
+Authored ~85% of a **140-tool Laravel Admin MCP server** (OAuth 2.1, per-user RBAC, confirmation tokens for risky actions, audit logs, Pest tests) letting staff run operations and AI-assisted submission reviews from Claude. Setting up **Build Factory Claude Code agents** (Docker, Coolify, Postgres, Jira/Notion webhooks) with isolated sandboxes, externalized credentials, and **persistent agent memory & system knowledge** automating `ticket → PR → preview → automated test → human review`.
+`Laravel` `MCP` `OAuth 2.1` `Claude Code Agents` `Docker` `Coolify` `Pest` `Jira / Notion`
 
 #### [Knogen.ai — Enterprise Agentic RAG Platform](https://mahavirvataliya.github.io/projects/knogen-ai)
 Production enterprise RAG with RBAC-scoped retrieval, grounded citations, SharePoint document automation, human-in-the-loop review, and cost-aware routing between local (Ollama) and hosted models.
@@ -47,13 +56,13 @@ Production enterprise RAG with RBAC-scoped retrieval, grounded citations, ShareP
 Cloudflare Zero Trust + Coolify self-hosted PaaS — every internal tool behind Zero Trust with centralized access policies and audit trails, so teams ship AI-built tools fast without betting the security posture.
 `Cloudflare Zero Trust` `Coolify` `Docker` `Terraform` `CI/CD`
 
-#### [Codebasics.io — Learning Platform at 1M+ Users](https://mahavirvataliya.github.io/projects/codebasics-io)
-High-traffic B2B/B2C platform scaled to 1M+ users at 99%+ uptime — critical stored procedure 4s → 100ms, DB performance +30%, multi-currency payments with idempotent transactions and webhook reconciliation.
-`Laravel` `React` `AWS` `Redis` `MySQL` `CloudFront`
-
 #### [CFR.org — Headless Replatforming](https://mahavirvataliya.github.io/projects/cfr-org)
 Replatformed the Council on Foreign Relations publication from legacy Drupal to headless WordPress + NextJS with custom Gutenberg-mapped rendering blocks and Python content-migration pipelines.
 `NextJS` `Headless WordPress` `Python` `Terraform` `Azure DevOps`
+
+#### Cloint (Multi-Tenant SaaS CRM) & Gurbani Darpan (HLS Video Streaming)
+Architected **Cloint** — a multi-tenant **Laravel + React Native** 12-factor SaaS CRM on AWS with OAuth2/JWT REST APIs, Twilio VoIP calling, and async Python/Pandas Excel microservices via RabbitMQ & Redis. Built **Gurbani Darpan** — a **Laravel + React / React Native** streaming platform with FFmpeg background jobs transcoding videos to multi-resolution **HLS** via S3 & CloudFront CDN.
+`PHP / Laravel` `React / React Native` `RabbitMQ` `Redis` `FFmpeg (HLS)` `Twilio` `AWS S3 & CloudFront`
 
 🔍 More case studies — including AI voice agents, multi-agent orchestration, and a police-department LLM product — at **[mahavirvataliya.github.io/projects](https://mahavirvataliya.github.io/projects)**
 
@@ -61,17 +70,17 @@ Replatformed the Council on Foreign Relations publication from legacy Drupal to 
 
 ### 🛠️ Tech Stack
 
-**Frontend** — React, NextJS (App Router, SSR/ISR), TypeScript, React Native, TailwindCSS, WebSockets
+**Frontend & Mobile** — React, NextJS (App Router, SSR/ISR), TypeScript, React Native (Expo), Vue.js, TailwindCSS, Bootstrap, WebSockets
 
-**Backend** — Python (FastAPI, Pandas), Node.js (NestJS), PHP (Laravel), REST APIs, event-driven queues (RabbitMQ, Redis)
+**Backend** — PHP (8.4), Laravel (9–13, Horizon, Swoole/Octane), Python (FastAPI, Pandas), Node.js (NestJS, Bun), Go, REST APIs, OAuth 2.0/2.1, JWT, event-driven queues (RabbitMQ, BullMQ, Redis, SQS)
 
-**Databases** — Supabase (Postgres, Auth, self-hosted), PostgreSQL, MySQL, Redis, MongoDB, DynamoDB, Milvus (vector)
+**Databases** — MySQL, PostgreSQL (TypeORM), Supabase (Postgres, Auth, self-hosted), Redis/Valkey, MongoDB, DynamoDB, Milvus (vector)
 
-**Agentic AI & LLM Products** — LangChain, RAG & embedding pipelines, multi-agent orchestration, MCP servers, AI evaluation gates, OpenAI + Ollama, AI voice agents (LiveKit, FreeSWITCH, Asterisk)
+**Agentic AI & LLM Products** — MCP servers (140+ tools), Claude Code factory agents (sandboxed runtimes, persistent memory & knowledge systems, custom skills/hooks), Cursor AI, LangChain, RAG & embedding pipelines, multi-agent orchestration, AI evaluation gates, OpenAI + Ollama, AI voice agents (LiveKit, FreeSWITCH, Asterisk)
 
-**Cloud & DevOps** — AWS (Lambda, EC2, S3, RDS, CloudFront), Azure, Cloudflare (Pages, CDN, Zero Trust, Stream), Docker, Terraform, GitHub Actions / GitLab CI, Coolify
+**Cloud & DevOps** — AWS (ECS Fargate, Graviton Spot, Lambda, EC2, S3, SES, SQS, RDS, CloudFront), Azure, Cloudflare (Pages, CDN, Zero Trust, Stream), Docker, Kubernetes, Terraform, GitHub Actions (OIDC) / GitLab CI / Jenkins, Nginx, Apache2, Coolify
 
-**Observability** — New Relic, CloudWatch, Uptime Kuma, SonarQube — production tracing, retries & failed-sync recovery
+**Testing & Observability** — Pest, PHPUnit, Jest, Sentry, k6, New Relic, CloudWatch, Uptime Kuma, SonarQube — production tracing, retries & failed-sync recovery
 
 ---
 

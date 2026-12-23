@@ -4,9 +4,9 @@
 
 # Mahavir Vataliya
 
-**Full-Stack Engineer — React, NextJS, Supabase, Python & Agentic AI**
+**Full-Stack Engineer — React, Laravel, NextJS, NestJs, Python & Agentic AI**
 
-📍 Jamnagar, India · 🌐 Fully remote 6+ years with US & EU B2B clients
+📍 Jamnagar, India · 🌐 Fully remote 8+ years with US & EU B2B clients
 
 *I own the full loop: customer conversation → product decision → build → deploy → production traces → iterate.*
 
